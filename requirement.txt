@@ -1,0 +1,1 @@
+A light weight web app (built using Python and Streamlit) where a corporate user can input details about an internal AI tool they want to deploy. The app evaluates the inputs against compliance frameworks (such as data privacy rules or risk-scoring matrices) and outputs an automated AI Ethics Governance Report.
